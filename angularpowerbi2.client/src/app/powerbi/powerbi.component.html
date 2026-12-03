@@ -1,0 +1,13 @@
+<h6>reporte power bi</h6>
+<div class="powerbi-wrapper">
+
+  <div #reportContainer class="powerbi-container" aria-label="Power BI report container"></div>
+  <div class="powerbi-toolbar" *ngIf="embedInfo">
+    <span class="meta">Report: <strong>{{ embedInfo.reportId }}</strong></span>
+    <span class="meta">Expires: <strong>{{ embedInfo.expiration | date:'short' }}</strong></span>
+    <button type="button" (click)="refreshEmbed()" class="btn">Refresh token</button>
+  </div>
+
+  <div *ngIf="loading" class="powerbi-loading">Cargando reporte...</div>
+  <div *ngIf="error" class="powerbi-error">Error al cargar Power BI: {{ error }}</div>
+</div>

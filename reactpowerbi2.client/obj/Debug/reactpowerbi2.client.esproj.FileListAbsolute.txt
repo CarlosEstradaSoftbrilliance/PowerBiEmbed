@@ -1,0 +1,1 @@
+D:\SOFTBRILLIANCE\WebApiBD\AngularPowerBi2\reactpowerbi2.client\obj\Debug\reactpowerbi2.client.esproj.CoreCompileInputs.cache

@@ -1,0 +1,37 @@
+/* src/app/powerbi/powerbi.component.css */
+.powerbi-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.powerbi-container {
+  height: 700px;
+  width: 100%;
+  border: 1px solid #e0e0e0;
+}
+
+.powerbi-toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.meta {
+  font-size: 13px;
+  color: #333;
+}
+
+.btn {
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.powerbi-loading {
+  color: #666;
+}
+
+.powerbi-error {
+  color: #b00020;
+  font-weight: 600;
+}

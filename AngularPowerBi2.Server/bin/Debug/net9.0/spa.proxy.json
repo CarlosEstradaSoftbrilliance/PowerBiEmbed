@@ -1,0 +1,10 @@
+{
+"SpaProxyServer": {
+"ServerUrl": "https://localhost:56621",
+"RedirectUrl": "",
+"LaunchCommand": "npm start",
+"WorkingDirectory": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\..\\angularpowerbi2.client",
+"MaxTimeoutInSeconds": "120",
+"KeepRunning": "false"
+}
+}

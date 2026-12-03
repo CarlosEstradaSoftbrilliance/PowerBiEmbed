@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\reactpowerbi2.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|solutionrelative:reactpowerbi2.client\\src\\main.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\reactpowerbi2.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|solutionrelative:reactpowerbi2.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\reactpowerbi2.client\\src\\powerbireport.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|solutionrelative:reactpowerbi2.client\\src\\powerbireport.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\reactpowerbi2.client\\reactpowerbi2.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{36FC4CE6-FD91-A6AA-D28A-AF1FA4E004D9}|reactpowerbi2.client\\reactpowerbi2.client.esproj|solutionrelative:reactpowerbi2.client\\reactpowerbi2.client.esproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|solutionrelative:angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|solutionrelative:angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\services\\powerbiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\services\\powerbiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\controllers\\powerbicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\controllers\\powerbicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\models\\azureadoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\models\\azureadoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.server\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{69E679E6-BE1A-425F-A40D-007A9830C2D3}|AngularPowerBi2.Server\\AngularPowerBi2.Server.csproj|solutionrelative:angularpowerbi2.server\\changelog.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.client\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|solutionrelative:angularpowerbi2.client\\.vscode\\launch.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|solutionrelative:angularpowerbi2.client\\src\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|d:\\softbrilliance\\webapibd\\angularpowerbi2\\angularpowerbi2.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B26ADAB8-29DC-3387-3DA8-05D65F1105D1}|angularpowerbi2.client\\angularpowerbi2.client.esproj|solutionrelative:angularpowerbi2.client\\src\\app\\app.component.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.tsx",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\App.tsx",
+              "RelativeDocumentMoniker": "reactpowerbi2.client\\src\\App.tsx",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\App.tsx",
+              "RelativeToolTip": "reactpowerbi2.client\\src\\App.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-10-24T19:46:58.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "reactpowerbi2.client",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\reactpowerbi2.client.esproj",
+              "RelativeDocumentMoniker": "reactpowerbi2.client\\reactpowerbi2.client.esproj",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\reactpowerbi2.client.esproj",
+              "RelativeToolTip": "reactpowerbi2.client\\reactpowerbi2.client.esproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-10-24T19:35:02.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\appsettings.Development.json",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\appsettings.Development.json",
+              "RelativeToolTip": "AngularPowerBi2.Server\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T23:07:27.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PowerBiController.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Controllers\\PowerBiController.cs",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\Controllers\\PowerBiController.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Controllers\\PowerBiController.cs",
+              "RelativeToolTip": "AngularPowerBi2.Server\\Controllers\\PowerBiController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:50:27.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PowerBIReport.tsx",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\PowerBIReport.tsx",
+              "RelativeDocumentMoniker": "reactpowerbi2.client\\src\\PowerBIReport.tsx",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\PowerBIReport.tsx",
+              "RelativeToolTip": "reactpowerbi2.client\\src\\PowerBIReport.tsx",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-10-22T01:48:43.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.tsx",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\main.tsx",
+              "RelativeDocumentMoniker": "reactpowerbi2.client\\src\\main.tsx",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\reactpowerbi2.client\\src\\main.tsx",
+              "RelativeToolTip": "reactpowerbi2.client\\src\\main.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-10-22T01:49:23.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "powerbi.component.ts",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts",
+              "RelativeDocumentMoniker": "angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts",
+              "RelativeToolTip": "angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.ts",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAwEsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-10-24T19:06:32.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Program.cs",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\Program.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Program.cs",
+              "RelativeToolTip": "AngularPowerBi2.Server\\Program.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T13:54:07.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PowerBiService.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Services\\PowerBiService.cs",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\Services\\PowerBiService.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Services\\PowerBiService.cs",
+              "RelativeToolTip": "AngularPowerBi2.Server\\Services\\PowerBiService.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAAAB0AAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T19:52:44.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "powerbi.component.html",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html",
+              "RelativeDocumentMoniker": "angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html",
+              "RelativeToolTip": "angularpowerbi2.client\\src\\app\\powerbi\\powerbi.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-20T19:40:02.447Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CHANGELOG.md",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\CHANGELOG.md",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\CHANGELOG.md",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\CHANGELOG.md",
+              "RelativeToolTip": "AngularPowerBi2.Server\\CHANGELOG.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2025-10-22T20:06:23.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\appsettings.json",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\appsettings.json",
+              "RelativeToolTip": "AngularPowerBi2.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-23T22:39:41.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AzureAdOptions.cs",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Models\\AzureAdOptions.cs",
+              "RelativeDocumentMoniker": "AngularPowerBi2.Server\\Models\\AzureAdOptions.cs",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\AngularPowerBi2.Server\\Models\\AzureAdOptions.cs",
+              "RelativeToolTip": "AngularPowerBi2.Server\\Models\\AzureAdOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T17:08:04.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\index.html",
+              "RelativeDocumentMoniker": "angularpowerbi2.client\\src\\index.html",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\index.html",
+              "RelativeToolTip": "angularpowerbi2.client\\src\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-21T13:15:33.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "app.component.html",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\app.component.html",
+              "RelativeDocumentMoniker": "angularpowerbi2.client\\src\\app\\app.component.html",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\src\\app\\app.component.html",
+              "RelativeToolTip": "angularpowerbi2.client\\src\\app\\app.component.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-21T13:29:32.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launch.json",
+              "DocumentMoniker": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\.vscode\\launch.json",
+              "RelativeDocumentMoniker": "angularpowerbi2.client\\.vscode\\launch.json",
+              "ToolTip": "D:\\SOFTBRILLIANCE\\WebApiBD\\AngularPowerBi2\\angularpowerbi2.client\\.vscode\\launch.json",
+              "RelativeToolTip": "angularpowerbi2.client\\.vscode\\launch.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-21T01:23:57.721Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
